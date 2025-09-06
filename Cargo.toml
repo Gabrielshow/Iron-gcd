@@ -1,0 +1,13 @@
+[package]
+name = "iron-gcd"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+iron = "0.6.1"
+router = "0.6.0"
+urlencoded = "0.6.0"
+lazy_static = "1.4"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+url = "2.5"
